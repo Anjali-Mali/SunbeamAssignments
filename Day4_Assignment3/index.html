@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>DKTE College</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">D</div>
+        <div class="brand">
+            <h1>DKTE</h1>
+            <p>Society's Textile And Engineering Institute</p>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#admission">Admission</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="welcome">
+            <div class="welcome-content">
+                <h2>Welcome to DKTE</h2>
+                <p>Discover excellence in education and innovation at DKTE.</p>
+                <a class="btn" href="#admission">Apply for Admission</a>
+            </div>
+        </section>
+
+        <section id="courses" class="courses section">
+            <h2>Available Courses</h2>
+            <p class="section-intro">Explore programs designed to build practical skills and career-ready knowledge.</p>
+
+            <div class="course-grid">
+                <article class="course-card">
+                    <h3>Textile Engineering</h3>
+                    <p>Learn textile technology, production processes and quality control.</p>
+                </article>
+                <article class="course-card">
+                    <h3>Computer Engineering</h3>
+                    <p>Study software development, computer systems and modern technologies.</p>
+                </article>
+                <article class="course-card">
+                    <h3>Mechanical Engineering</h3>
+                    <p>Develop expertise in machinery, design, manufacturing and automation.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="admission" class="admission section">
+            <div class="admission-heading">
+                <h2>Admission Enquiry</h2>
+                <p>Complete the form and our admission team will contact you.</p>
+            </div>
+
+            <form class="enquiry-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select a course</option>
+                        <option>Textile Engineering</option>
+                        <option>Computer Engineering</option>
+                        <option>Mechanical Engineering</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn full-width">Submit Enquiry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Contact DKTE</h2>
+        <p>Address: Rajwada Chowk, Ichalkaranji, Maharashtra 416115</p>
+        <p>Phone: +91 230 242 4115 | Email: info@dkte.ac.in</p>
+        <p>&copy; 2026 DKTE. All rights reserved.</p>
+    </footer>
+</body>
+</html>
