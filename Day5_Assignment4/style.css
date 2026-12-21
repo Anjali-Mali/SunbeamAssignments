@@ -78,3 +78,17 @@ body {
     background-color: rgb(246, 197, 4);
     border-radius: 5px;
 }
+
+.course-card.card {
+    height: 320px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.course-card .card-title {
+    text-align: center;
+}

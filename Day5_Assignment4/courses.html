@@ -1,87 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="style.css"> -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <title>Document</title>
 </head>
+
 <body>
-    <header class="navbar">
-        <div class="logo">S</div>
-        <div class="brand">
-            <h1>Sunbeaam</h1>
-            <p>Empowering carrers with technology</p>
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(48, 48, 124);"
+        aria-label="Main navigation">
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <span
+                    class="d-flex align-items-center justify-content-center rounded-circle bg-warning text-dark fw-bold fs-4"
+                    style="width: 52px; height: 52px;">
+                    S
+                </span>
+
+                <span>
+                    <span class="d-block fs-5 fw-bold">Sunbeaam</span>
+                    <small class="d-block">Empowering carrers with technology</small>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="courses.html">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="addmission.html">Addmission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
         </div>
+    </nav>
 
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="addmission.html">Admission</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section class="d-flex justify-content-center align-items-center text-white" style="min-height: calc(70vh - 80px);background-color: rgb(28, 28, 98);">
+    <section class="d-flex justify-content-center align-items-center text-white"
+        style="min-height: calc(60vh - 80px);background-color: rgb(28, 28, 98);">
         <div class="container mx-auto p-5 text-center" style="background-color: rgb(28, 28, 98);">
-          <p class="text-uppercase">About us</p>
-          <h1 class="fw-bold">Explore our Cources</h1>
-          <p class="lead mb-0">Discover industry-ready programs designed to launch your IT career</p>
+            <p class="text-uppercase">About us</p>
+            <h1 class="fw-bold">Explore our Cources</h1>
+            <p class="lead mb-0">Discover industry-ready programs designed to launch your IT career</p>
         </div>
     </section>
 
     <div class="row p-4" style="background-color: rgb(28, 28, 98);">
         <div class="col-sm-6">
-            <div class="card">
-            <div class="card-body p-5">
-                <h5 class="card-title fw-bold fs-3">PG Certificate Programme in Advanced Computing (PGCP-AC)</h5>
-                <p class="card-text">The most popular PG certificate programme of C-DAC is PGCP-AC.</p>
-            </div>
-            </div>
-        </div>
-        <div class="col-sm-6">
-            <div class="card">
-            <div class="card-body p-5">
-                <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in Mobile Computing (PGCP-MC)</h5>
-                <p class="card-text">The Postgraduate Certificate Programme in Mobile Computing (PGCP-MC) targets electronics, computer science or IT engineers who wish to enter the field of mobile computing.</p>
-            </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row p-4" style="background-color: rgb(28, 28, 98);">
-        <div class="col-sm-6">
-            <div class="card">
-            <div class="card-body p-5">
-                <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in Embedded Systems Design (PGCP-ESD)</h5>
-                <p class="card-text">Keeping in view the increasing use of embedded systems in everyday life and the need for trained human resources in this emerging field, C-DAC launched PGCP-ESD programme for Computer, IT and Electronics Engineers.</p>
-            </div>
+            <div class="card course-card">
+                <div class="card-body p-5">
+                    <h5 class="card-title fw-bold fs-3">PG Certificate Programme in Advanced Computing (PGCP-AC)</h5>
+                    <p class="card-text">The most popular PG certificate programme of C-DAC is PGCP-AC.</p>
+                </div>
             </div>
         </div>
         <div class="col-sm-6">
-            <div class="card">
-            <div class="card-body p-5">
-                <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA)</h5>
-                <p class="card-text">The PGCP-BDA will educate candidates who want to make an impact in the corporate and academic world in the field of Big Data Analytics as Data Scientists and Researchers, Big Data Leads/Investigators/Managers, Business Analysts and Data Visualization Specialists.</p>
-            </div>
+            <div class="card course-card">
+                <div class="card-body p-5">
+                    <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in Mobile Computing
+                        (PGCP-MC)</h5>
+                    <p class="card-text">The Postgraduate Certificate Programme in Mobile Computing (PGCP-MC) targets
+                        electronics, computer science or IT engineers who wish to enter the field of mobile computing.
+                    </p>
+                </div>
             </div>
         </div>
     </div>
 
     <div class="row p-4" style="background-color: rgb(28, 28, 98);">
         <div class="col-sm-6">
-            <div class="card">
-            <div class="card-body p-5">
-                <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in IT Infrastructure, Systems and Security (PGCP-ITISS)</h5>
-                <p class="card-text">The objective of PGCP-ITISS is to train students in the field of Human-Computer Interaction and Cyber ​​and Network Security.</p>
+            <div class="card course-card">
+                <div class="card-body p-5">
+                    <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in Embedded Systems Design
+                        (PGCP-ESD)</h5>
+                    <p class="card-text">Keeping in view the increasing use of embedded systems in everyday life and the
+                        need for trained human resources in this emerging field, C-DAC launched PGCP-ESD programme for
+                        Computer, IT and Electronics Engineers.</p>
+                </div>
             </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="card course-card">
+                <div class="card-body p-5">
+                    <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in Big Data Analytics
+                        (PGCP-BDA)</h5>
+                    <p class="card-text">The PGCP-BDA will educate candidates who want to make an impact in the
+                        corporate and academic world in the field of Big Data Analytics as Data Scientists and
+                        Researchers, Big Data Leads/Investigators/Managers, Business Analysts and Data Visualization
+                        Specialists.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row p-4" style="background-color: rgb(28, 28, 98);">
+        <div class="col-sm-6">
+            <div class="card course-card">
+                <div class="card-body p-5">
+                    <h5 class="card-title fw-bold fs-3">Post Graduate Certificate Programme in IT Infrastructure,
+                        Systems and Security (PGCP-ITISS)</h5>
+                    <p class="card-text">The objective of PGCP-ITISS is to train students in the field of Human-Computer
+                        Interaction and Cyber ​​and Network Security.</p>
+                </div>
             </div>
         </div>
     </div>
 </body>
+
 </html>
