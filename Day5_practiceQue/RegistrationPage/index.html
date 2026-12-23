@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <form class="form">
+        <h2>Create Account</h2>
+        <p>Register to get started</p>
+        <div>
+            <label for="name">Full Name</label><br>
+            <input type="text" id="name" placeholder="Enter your name"><br>
+
+            <label for="email" >Email Address</label><br>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="number">Phone Number</label><br>
+            <input type="tel" id="number" placeholder="Enter your phone number">
+
+            <label for="password">Password</label><br>
+            <input type="password" placeholder="Enter your password">
+
+            <label for="passwordconformation">Confirm Password</label><br>
+            <input type="password" placeholder="Confirm your password">
+        </div>
+        <button type="button" class="btn" onclick="register()">Register</button>
+        <p>Already have an account? <a href="../LoginPage/index.html">Login</a></p>
+    </form>
+    <div class="info" style="height: 50px; background-color: aqua; text-align: center;"></div>
+
+    <script>
+        function register() {
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+
+            const info = document.querySelector(".info");
+            info.textContent = `Name : ${name}
+                                Email : ${email}`;
+
+            console.log(name, email);
+        };
+    </script>
+</body>
+</html>
