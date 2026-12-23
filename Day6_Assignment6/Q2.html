@@ -28,11 +28,11 @@
 
                 <div class="col-md-8">
                     <input type="text" class="form-control form-control-lg rounded-3" placeholder="Enter a task..."
-                        id="input">
+                        id="taskInput">
                 </div>
 
                 <div class="col-md-4">
-                    <button class="btn btn-primary btn-lg w-100 rounded-3" onclick="input()">
+                    <button class="btn btn-primary btn-lg w-100 rounded-3" onclick="addTask()">
                         <i class="bi bi-plus-lg"></i> Add Task
                     </button>
                 </div>
@@ -46,6 +46,7 @@
                         <h5 class="fw-bold mb-0">
                             <i class="bi bi-list-ul me-2"></i>
                             Total Tasks:
+                            <span id="totalCount">0</span>
                         </h5>
                     </div>
                 </div>
@@ -55,49 +56,75 @@
                         <h5 class="fw-bold mb-0 text-dark">
                             <i class="bi bi-check-circle-fill text-success me-2"></i>
                             Completed:
+                            <span id="completedCount">0</span>
                         </h5>
                     </div>
                 </div>
 
             </div>
 
-            <div class="d-flex flex-column gap-3">
-
-                <!-- <div class="d-flex align-items-center justify-content-between bg-success-subtle p-3 rounded-3">
-
-                </div> -->
-
-            </div>
+            <div id="taskList" class="d-flex flex-column gap-3"></div>
 
         </div>
 
     </div>
     <script>
-        function input() {
+        let totalTask = 0;
+        let completedTask = 0;
+
+        function updateTotalCount() {
+            document.getElementById("totalCount").textContent = totalTask;
+        }
+
+        function updateCompletedCount() {
+            document.getElementById("completedCount").textContent = completedTask;
+        }
+
+        function addTask(){
+
             const taskDiv = document.createElement("div");
-            taskDiv.className = "d-flex align-items-center justify-content-between border p-3 rounded-3";
+            taskDiv.className = "d-flex align-items-center justify-content-between border rounded-3 p-3";
+
+            const innerDiv = document.createElement("div");
+            innerDiv.className = "d-flex align-items-center gap-3";
 
             const checkbox = document.createElement("input");
             checkbox.type = "checkbox";
             checkbox.className = "form-check-input";
+            checkbox.onchange = function () {
+                completedTask += checkbox.checked ? 1 : -1;
+                updateCompletedCount();
+            };
 
             const taskName = document.createElement("span");
-            taskName.textContent = "Learn HTML";
             taskName.className = "fw-semibold fs-5";
 
             const deleteBtn = document.createElement("button");
             deleteBtn.className = "btn btn-danger";
-            deleteBtn.innerHTML = '<i class="bi bi-trash3"></i>';
+            deleteBtn.textContent = "Delete";
+            deleteBtn.onclick = function () {
+                totalTask -= 1;
+                updateTotalCount();
 
-            const taskContent = document.createElement("div");
+                if (checkbox.checked) {
+                    completedTask -= 1;
+                    updateCompletedCount();
+                }
+                taskDiv.remove();
+            };
 
-            taskContent.className = "d-flex align-items-center gap-3";
-            taskContent.appendChild(checkbox);
-            taskContent.appendChild(taskName);
+            innerDiv.appendChild(checkbox);
+            innerDiv.appendChild(taskName);
 
-            taskDiv.appendChild(taskContent);
+            taskDiv.appendChild(innerDiv);
             taskDiv.appendChild(deleteBtn);
 
+            document.getElementById("taskList").appendChild(taskDiv);
+
+            const task = document.getElementById("taskInput");
+            taskName.textContent = task.value;
+            totalTask += 1;
+            updateTotalCount();
         }
     </script>
 
